@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<meta name="description" content="Tell KERUSEN about the website you want." />
+<meta name="theme-color" content="#0422b2" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://kerubisen.github.io/form/" />
+<meta property="og:title" content="Website Form by KERUSEN" />
+<meta property="og:description" content="Answer a few questions so I can make your website." />
+<meta property="og:image" content="https://kerubisen.github.io/share.jpg" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<title>Website Form by KERUSEN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&display=swap" rel="stylesheet" />
+<style>
+:root { --blue: #0a35c8; --deep: #0422b2; --cyan: #25d7fb; --ink: #030306; --red: #d9061a; --pale: #b5edff; --grey: #4d5670;
+  --heavy: 'Archivo', 'Arial Black', sans-serif; --text: 'Alegreya Sans', 'Segoe UI', sans-serif; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; font: 500 18px/1.4 var(--text); color: var(--ink); background: linear-gradient(170deg, #37d8ff, #0a5cf5 34%, var(--deep) 72%) fixed; }
+button, input, textarea { font: inherit; color: inherit; }
+button, a.btn { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.top { position: sticky; top: 0; z-index: 5; background: var(--ink); color: #fff; }
+.top > div { max-width: 780px; margin: auto; padding: 10px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.top b { font: italic 900 17px/1 var(--heavy); letter-spacing: -.02em; }
+.top span { font: italic 700 14px/1 var(--heavy); color: var(--pale); }
+.bar { height: 5px; background: #2b3350; } .bar i { display: block; height: 100%; background: var(--cyan); transition: width .3s; }
+main { max-width: 780px; margin: 0 auto; padding: 18px 12px 120px; }
+.card { position: relative; background: #fff; padding: 26px 20px 30px; border-right: 6px solid var(--red); animation: in .3s cubic-bezier(.16, 1, .3, 1); overflow: hidden; }
+@keyframes in { from { opacity: 0; transform: translateX(26px); } }
+.no { position: absolute; right: 10px; top: 14px; font: italic 900 92px/.72 var(--heavy); font-stretch: 75%; letter-spacing: -.07em; color: #d9f5ff; pointer-events: none; }
+h1 { position: relative; font: italic 900 clamp(30px, 8vw, 46px)/1 var(--heavy); font-stretch: 86%; letter-spacing: -.035em; word-spacing: .12em; padding-right: 70px; text-wrap: balance; }
+h1:focus { outline: none; }
+.note { position: relative; margin-top: 10px; color: var(--grey); max-width: 34em; }
+h2 { font: italic 800 20px/1.15 var(--heavy); letter-spacing: -.03em; color: var(--blue); margin: 30px 0 -6px; }
+fieldset, .q { border: 0; padding: 0; min-width: 0; margin-top: 24px; position: relative; }
+.lab { display: block; font-weight: 800; font-size: 19px; line-height: 1.25; padding: 0; }
+.lab em { color: var(--red); font-style: normal; }
+.help { display: block; font-size: 16px; line-height: 1.35; color: var(--grey); margin-top: 2px; }
+input[type=text], textarea { display: block; width: 100%; margin-top: 8px; padding: 11px 12px; background: #eef4ff; border: 0; border-bottom: 3px solid #7f9be8; border-radius: 0; font-size: 18px; line-height: 1.35; }
+input[type=text]:focus, textarea:focus { background: #fff; outline: 3px solid var(--cyan); outline-offset: 0; border-color: var(--blue); }
+textarea { resize: vertical; field-sizing: content; }
+.opts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr)); gap: 8px; margin-top: 10px; }
+.opts label { display: flex; align-items: center; gap: 11px; min-height: 46px; padding: 8px 12px; background: #eef4ff; cursor: pointer; line-height: 1.2; }
+.opts input { appearance: none; flex: none; width: 22px; height: 22px; border: 2px solid var(--blue); background: #fff; display: grid; place-items: center; }
+.opts input.one { border-radius: 50%; }
+.opts input:checked { background: #fff; border-color: #fff; }
+.opts input:checked::after { content: ''; width: 6px; height: 12px; border: solid var(--red); border-width: 0 3.5px 3.5px 0; rotate: 42deg; margin-top: -4px; }
+.opts label:has(:checked) { background: var(--ink); color: #fff; }
+.opts label:has(:disabled) { opacity: .5; cursor: not-allowed; }
+.item { margin-top: 16px; padding: 4px 14px 18px; border-left: 5px solid var(--cyan); background: #f8faff; }
+.item input[type=text], .item textarea { background: #fff; }
+.item header { display: flex; justify-content: space-between; align-items: center; min-height: 44px; font: italic 800 16px/1 var(--heavy); }
+.item .q { margin-top: 12px; } .item .lab { font-size: 17px; }
+.link { background: none; border: 0; padding: 10px 4px; text-decoration: underline; font-weight: 700; color: #b10015; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 10px 24px; border: 0; background: var(--blue); color: #fff; font: italic 800 17px/1.1 var(--heavy); letter-spacing: -.02em; text-decoration: none; text-align: center; clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
+.btn:hover { background: var(--red); } .btn.dark { background: var(--ink); } .btn.soft { background: #dfe9ff; color: var(--deep); } .btn.soft:hover { background: var(--pale); }
+.btn:focus-visible { outline-offset: -5px; outline-color: #fff; } .btn.soft:focus-visible { outline-color: var(--red); }
+.add { margin-top: 16px; }
+.nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: #fff; box-shadow: 0 -3px 0 var(--cyan); padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); }
+.nav > div { max-width: 756px; margin: auto; display: flex; justify-content: space-between; gap: 10px; } .nav .btn { flex: 0 1 220px; }
+ul.how { padding-left: 1.1em; margin-top: 18px; display: grid; gap: 8px; }
+.missing { margin-top: 20px; padding: 14px 16px; background: #fff1f2; border-left: 5px solid var(--red); }
+.missing summary { font-weight: 800; cursor: pointer; } .missing summary::after { content: " Show"; color: #b10015; text-decoration: underline; } .missing[open] summary::after { content: " Hide"; }
+.missing ul { list-style: none; padding: 0; margin-top: 6px; } .missing .link { text-align: left; padding: 8px 0; }
+.steps { list-style: none; padding: 0; margin-top: 22px; display: grid; gap: 20px; }
+.steps b { display: block; font-size: 19px; } .steps .btn { margin-top: 10px; }
+.ok { margin-top: 8px; font-weight: 700; color: #0a6b34; min-height: 1.4em; }
+#out { margin-top: 10px; max-height: 340px; white-space: pre-wrap; font-size: 16px; }
+.more { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+@media (min-width: 700px) { .card { padding: 40px 44px 44px; } .no { font-size: 190px; right: 26px; top: 22px; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="top"><div><b>KERUSEN</b><span id="where"></span></div><div class="bar" style="padding:0;max-width:none;display:block"><i id="fill"></i></div></div>
+<main id="main"><noscript><div class="card">Please turn on JavaScript to answer this form.</div></noscript></main>
+<div class="nav"><div><button type="button" class="btn soft" id="back">Back</button><button type="button" class="btn" id="next">Next</button></div></div>
+<script src="questions.js"></script>
+<script src="form.js"></script>
+</body>
+</html>
