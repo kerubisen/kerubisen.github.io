@@ -1,4 +1,4 @@
-import{r as Ki,j as si}from"./index-Bv_ohmAN.js";/**
+import{r as Ki,j as si}from"./index-Di-6dqmm.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
